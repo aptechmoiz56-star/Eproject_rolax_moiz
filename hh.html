@@ -1,0 +1,1067 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ROLEX LUXURY | Premium Watches</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+:root {
+  --gold: #d4af37;
+  --black: #080808;
+  --dark: #141414;
+  --white: #f8f5ed;
+  --gray: #aaa;
+}
+
+body {
+  background: var(--black);
+  color: var(--white);
+  font-family: 'Poppins', sans-serif;
+}
+
+button, input, textarea {
+  font-family: inherit;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.topbar {
+  background: var(--gold);
+  color: #111;
+  text-align: center;
+  padding: 9px;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 7%;
+  border-bottom: 1px solid #292929;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #080808ee;
+  backdrop-filter: blur(10px);
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 25px;
+  letter-spacing: 3px;
+  color: var(--gold);
+}
+
+nav {
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  font-size: 12px;
+  color: #ddd;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+nav a:hover {
+  color: var(--gold);
+}
+
+.cart-button {
+  background: var(--gold);
+  color: #111;
+  padding: 10px 17px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 650px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 70px 8%;
+  gap: 40px;
+  background:
+    radial-gradient(ellipse at 75% 50%, #302719, #111 40%, #080808 75%);
+}
+
+.hero-content {
+  max-width: 550px;
+}
+
+.tag {
+  color: var(--gold);
+  letter-spacing: 4px;
+  font-size: 12px;
+  margin-bottom: 25px;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(45px, 6vw, 75px);
+  line-height: 1.12;
+  font-weight: 500;
+}
+
+.hero h1 span {
+  color: var(--gold);
+}
+
+.hero p {
+  color: var(--gray);
+  margin: 25px 0;
+  line-height: 1.9;
+  font-size: 14px;
+}
+
+.gold-btn {
+  display: inline-block;
+  padding: 15px 30px;
+  background: var(--gold);
+  color: #111;
+  border: 1px solid var(--gold);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.gold-btn:hover {
+  background: transparent;
+  color: var(--gold);
+}
+
+.hero-image {
+  width: 45%;
+  height: 470px;
+  object-fit: cover;
+  border: 1px solid #d4af3755;
+  border-radius: 5px;
+  box-shadow: 0 20px 60px #000;
+}
+
+/* FEATURES */
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  background: #111;
+  border-top: 1px solid #333;
+  border-bottom: 1px solid #333;
+}
+
+.feature {
+  text-align: center;
+  padding: 30px 15px;
+  border-right: 1px solid #333;
+}
+
+.feature h3 {
+  color: var(--gold);
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 8px;
+}
+
+.feature p {
+  font-size: 11px;
+  color: var(--gray);
+}
+
+/* GENERAL SECTIONS */
+
+.section {
+  padding: 85px 8%;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.section-heading small {
+  color: var(--gold);
+  letter-spacing: 4px;
+}
+
+.section-heading h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 42px;
+  font-weight: 500;
+  margin: 12px 0;
+}
+
+.section-heading p {
+  color: var(--gray);
+  font-size: 13px;
+}
+
+/* CATEGORIES */
+
+.categories {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.category {
+  position: relative;
+  height: 280px;
+  overflow: hidden;
+  background: #171717;
+}
+
+.category img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: .65;
+  transition: .5s;
+}
+
+.category:hover img {
+  transform: scale(1.08);
+  opacity: .9;
+}
+
+.category h3 {
+  position: absolute;
+  bottom: 25px;
+  left: 25px;
+  font-family: 'Playfair Display', serif;
+  font-size: 28px;
+  color: white;
+}
+
+/* PRODUCTS */
+
+.filters {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.filter-btn {
+  background: transparent;
+  border: 1px solid #555;
+  color: white;
+  padding: 10px 18px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+  background: var(--gold);
+  color: #111;
+  border-color: var(--gold);
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.product {
+  background: var(--dark);
+  border: 1px solid #292929;
+  padding: 18px;
+  transition: .3s;
+}
+
+.product:hover {
+  border-color: var(--gold);
+  transform: translateY(-5px);
+}
+
+.product-image {
+  height: 260px;
+  background: #101010;
+  overflow: hidden;
+}
+
+.product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: .4s;
+}
+
+.product:hover img {
+  transform: scale(1.06);
+}
+
+.product h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 23px;
+  margin: 17px 0 5px;
+}
+
+.product p {
+  font-size: 12px;
+  color: var(--gray);
+}
+
+.product-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 18px;
+}
+
+.price {
+  color: var(--gold);
+  font-weight: 600;
+}
+
+.add-btn {
+  background: var(--gold);
+  border: none;
+  padding: 10px 13px;
+  cursor: pointer;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* FEATURE BANNER */
+
+.banner {
+  margin: 0 8%;
+  min-height: 340px;
+  background:
+    linear-gradient(90deg, #090909ee, #09090955),
+    url("https://images.unsplash.com/photo-1547996160-81dfa63595aa?w=1400") center/cover;
+  display: flex;
+  align-items: center;
+  padding: 50px;
+}
+
+.banner h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 42px;
+}
+
+.banner p {
+  color: #ccc;
+  margin: 15px 0 25px;
+}
+
+/* ABOUT */
+
+.about {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 55px;
+  align-items: center;
+  background: #111;
+}
+
+.about img {
+  width: 100%;
+  height: 390px;
+  object-fit: cover;
+}
+
+.about h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 42px;
+  color: var(--gold);
+}
+
+.about p {
+  color: var(--gray);
+  font-size: 13px;
+  line-height: 2;
+  margin: 20px 0;
+}
+
+/* REVIEWS */
+
+.reviews {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.review {
+  background: #171717;
+  padding: 28px;
+  border: 1px solid #333;
+}
+
+.stars {
+  color: var(--gold);
+  margin-bottom: 15px;
+}
+
+.review p {
+  color: #bbb;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.review h4 {
+  margin-top: 20px;
+  color: var(--gold);
+}
+
+/* NEWSLETTER */
+
+.newsletter {
+  text-align: center;
+  background: #17130c;
+  padding: 70px 20px;
+}
+
+.newsletter h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 38px;
+}
+
+.newsletter p {
+  color: #aaa;
+  margin: 15px 0 25px;
+}
+
+.newsletter input {
+  padding: 14px;
+  width: min(300px, 65%);
+  border: 1px solid var(--gold);
+  background: #090909;
+  color: white;
+}
+
+/* CONTACT */
+
+.contact {
+  max-width: 650px;
+  margin: auto;
+}
+
+.contact input,
+.contact textarea {
+  width: 100%;
+  padding: 15px;
+  margin: 10px 0;
+  background: #171717;
+  border: 1px solid #444;
+  color: white;
+}
+
+.contact textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+/* CART */
+
+.cart-panel {
+  display: none;
+  position: fixed;
+  z-index: 200;
+  right: 0;
+  top: 0;
+  width: min(400px, 100%);
+  height: 100vh;
+  background: #151515;
+  padding: 25px;
+  overflow-y: auto;
+  box-shadow: -10px 0 30px #000;
+}
+
+.cart-panel.open {
+  display: block;
+}
+
+.cart-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.cart-head h2 {
+  color: var(--gold);
+  font-family: 'Playfair Display', serif;
+}
+
+.close-cart {
+  color: white;
+  background: none;
+  border: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.cart-item {
+  border-bottom: 1px solid #444;
+  padding: 15px 0;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 13px;
+}
+
+.cart-item button {
+  background: transparent;
+  border: 1px solid #777;
+  color: white;
+  padding: 4px 8px;
+  cursor: pointer;
+  margin: 3px;
+}
+
+.cart-total {
+  margin: 25px 0;
+  color: var(--gold);
+  font-size: 20px;
+}
+
+footer {
+  background: #050505;
+  border-top: 1px solid #333;
+  padding: 45px 8%;
+  text-align: center;
+}
+
+footer h2 {
+  color: var(--gold);
+  font-family: 'Playfair Display', serif;
+  letter-spacing: 3px;
+}
+
+footer p {
+  color: #888;
+  margin-top: 12px;
+  font-size: 12px;
+}
+
+@media(max-width:850px) {
+  header {
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+
+  nav {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-image {
+    width: 90%;
+    height: 330px;
+  }
+
+  .products,
+  .categories,
+  .reviews {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media(max-width:550px) {
+  .products,
+  .categories,
+  .reviews,
+  .features {
+    grid-template-columns: 1fr;
+  }
+
+  .section {
+    padding: 55px 6%;
+  }
+
+  .section-heading h2 {
+    font-size: 32px;
+  }
+
+  .banner {
+    margin: 0 5%;
+    padding: 25px;
+  }
+
+  .banner h2 {
+    font-size: 32px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+  DISCOVER TIMELESS ELEGANCE | NEW COLLECTION AVAILABLE
+</div>
+
+<header>
+  <div class="logo">ROLEX LUXURY</div>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#categories">Categories</a>
+    <a href="#collection">Collection</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <button class="cart-button" onclick="toggleCart()">
+    CART (<span id="cart-count">0</span>)
+  </button>
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+  <div class="hero-content">
+    <div class="tag">THE ART OF TIME</div>
+
+    <h1>
+      TIME IS YOUR<br>
+      <span>GREATEST LUXURY.</span>
+    </h1>
+
+    <p>
+      Discover a world of timeless elegance.
+      Explore premium watch designs that combine
+      sophistication, confidence and style.
+    </p>
+
+    <a href="#collection" class="gold-btn">
+      SHOP COLLECTION
+    </a>
+  </div>
+
+  <img class="hero-image"
+    src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=1000"
+    alt="Luxury watch">
+</section>
+
+<!-- FEATURES -->
+
+<section class="features">
+  <div class="feature">
+    <h3>Premium Designs</h3>
+    <p>Elegant and timeless styles</p>
+  </div>
+
+  <div class="feature">
+    <h3>Quality Selection</h3>
+    <p>Carefully selected timepieces</p>
+  </div>
+
+  <div class="feature">
+    <h3>Customer Care</h3>
+    <p>Support when you need it</p>
+  </div>
+</section>
+
+<!-- CATEGORIES -->
+
+<section class="section" id="categories">
+
+  <div class="section-heading">
+    <small>EXPLORE OUR WORLD</small>
+    <h2>Shop By Category</h2>
+    <p>Find a timepiece that matches your personality.</p>
+  </div>
+
+  <div class="categories">
+
+    <a href="#collection" class="category">
+      <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=700" alt="Men's watch">
+      <h3>Men's Watches</h3>
+    </a>
+
+    <a href="#collection" class="category">
+      <img src="https://images.unsplash.com/photo-1547996160-81dfa63595aa?w=700" alt="Women's watch">
+      <h3>Women's Watches</h3>
+    </a>
+
+    <a href="#collection" class="category">
+      <img src="https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=700" alt="Luxury watch">
+      <h3>Luxury Collection</h3>
+    </a>
+
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+
+<section class="section" id="collection">
+
+  <div class="section-heading">
+    <small>OUR EXCLUSIVE SELECTION</small>
+    <h2>Featured Watches</h2>
+    <p>Explore our latest designs.</p>
+  </div>
+
+  <div class="filters">
+    <button class="filter-btn active" onclick="filterProducts('all',this)">All</button>
+    <button class="filter-btn" onclick="filterProducts('men',this)">Men</button>
+    <button class="filter-btn" onclick="filterProducts('women',this)">Women</button>
+    <button class="filter-btn" onclick="filterProducts('luxury',this)">Luxury</button>
+  </div>
+
+  <div class="products">
+
+    <div class="product" data-category="men luxury">
+      <div class="product-image">
+        <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=700" alt="Classic gold watch">
+      </div>
+      <h3>The Classic</h3>
+      <p>Elegant Gold Design</p>
+      <div class="product-bottom">
+        <span class="price">PKR 24,500</span>
+        <button class="add-btn" onclick="addCart('The Classic',24500)">ADD +</button>
+      </div>
+    </div>
+
+    <div class="product" data-category="men">
+      <div class="product-image">
+        <img src="https://images.unsplash.com/photo-1524805444758-089113d48a6d?w=700" alt="Silver watch">
+      </div>
+      <h3>The Meridian</h3>
+      <p>Modern Silver Design</p>
+      <div class="product-bottom">
+        <span class="price">PKR 19,900</span>
+        <button class="add-btn" onclick="addCart('The Meridian',19900)">ADD +</button>
+      </div>
+    </div>
+
+    <div class="product" data-category="men luxury">
+      <div class="product-image">
+        <img src="https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=700" alt="Black luxury watch">
+      </div>
+      <h3>The Obsidian</h3>
+      <p>Premium Black Design</p>
+      <div class="product-bottom">
+        <span class="price">PKR 21,500</span>
+        <button class="add-btn" onclick="addCart('The Obsidian',21500)">ADD +</button>
+      </div>
+    </div>
+
+    <div class="product" data-category="women">
+      <div class="product-image">
+        <img src="https://images.unsplash.com/photo-1547996160-81dfa63595aa?w=700" alt="Elegant wristwatch">
+      </div>
+      <h3>The Elegance</h3>
+      <p>Classic Elegant Design</p>
+      <div class="product-bottom">
+        <span class="price">PKR 18,500</span>
+        <button class="add-btn" onclick="addCart('The Elegance',18500)">ADD +</button>
+      </div>
+    </div>
+
+    <div class="product" data-category="luxury">
+      <div class="product-image">
+        <img src="https://images.unsplash.com/photo-1434056886845-dac89ffe9b56?w=700" alt="Luxury watch">
+      </div>
+      <h3>The Royal</h3>
+      <p>Premium Luxury Design</p>
+      <div class="product-bottom">
+        <span class="price">PKR 29,500</span>
+        <button class="add-btn" onclick="addCart('The Royal',29500)">ADD +</button>
+      </div>
+    </div>
+
+    <div class="product" data-category="women luxury">
+      <div class="product-image">
+        <img src="https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=700" alt="Gold watch">
+      </div>
+      <h3>The Prestige</h3>
+      <p>Gold Luxury Collection</p>
+      <div class="product-bottom">
+        <span class="price">PKR 26,500</span>
+        <button class="add-btn" onclick="addCart('The Prestige',26500)">ADD +</button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- PROMOTIONAL BANNER -->
+
+<section class="banner">
+  <div>
+    <div class="tag">TIMELESS COLLECTION</div>
+    <h2>Elegance Never Goes<br>Out Of Style.</h2>
+    <p>Discover your next favourite timepiece.</p>
+    <a href="#collection" class="gold-btn">DISCOVER MORE</a>
+  </div>
+</section>
+
+<!-- ABOUT -->
+
+<section class="section about" id="about">
+
+  <img src="https://images.unsplash.com/photo-1547996160-81dfa63595aa?w=900" alt="Luxury watch close up">
+
+  <div>
+    <div class="tag">OUR STORY</div>
+    <h2>More Than Just A Watch.</h2>
+
+    <p>
+      At Rolex Luxury, we believe a watch is more
+      than a way to tell time. It is a symbol of
+      personal style, confidence and individuality.
+    </p>
+
+    <p>
+      Our collection celebrates elegant designs,
+      attention to detail and timeless fashion.
+      Find a watch that tells your story.
+    </p>
+
+    <a href="#collection" class="gold-btn">EXPLORE NOW</a>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+
+<section class="section">
+
+  <div class="section-heading">
+    <small>CLIENT EXPERIENCES</small>
+    <h2>Customer Reviews</h2>
+  </div>
+
+  <div class="reviews">
+
+    <div class="review">
+      <div class="stars">★★★★★</div>
+      <p>"Beautiful design and a very elegant look. I love the collection."</p>
+      <h4>Ali R.</h4>
+    </div>
+
+    <div class="review">
+      <div class="stars">★★★★★</div>
+      <p>"The website looks premium and the watch styles are amazing."</p>
+      <h4>Ahmed K.</h4>
+    </div>
+
+    <div class="review">
+      <div class="stars">★★★★★</div>
+      <p>"A lovely collection with classic and modern styles."</p>
+      <h4>Usman M.</h4>
+    </div>
+
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+
+<section class="newsletter">
+  <h2>Join Our Exclusive Club</h2>
+  <p>Subscribe for collection updates and special announcements.</p>
+
+  <form onsubmit="subscribe(event)">
+    <input type="email" placeholder="Enter your email" required>
+    <button class="gold-btn">SUBSCRIBE</button>
+  </form>
+</section>
+
+<!-- CONTACT -->
+
+<section class="section" id="contact">
+
+  <div class="section-heading">
+    <small>GET IN TOUCH</small>
+    <h2>Contact Us</h2>
+    <p>We would love to hear from you.</p>
+  </div>
+
+  <form class="contact" onsubmit="contactMessage(event)">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <input type="text" placeholder="Subject" required>
+    <textarea placeholder="Write your message..." required></textarea>
+    <button class="gold-btn">SEND MESSAGE</button>
+  </form>
+
+</section>
+
+<!-- SHOPPING CART -->
+
+<div class="cart-panel" id="cart-panel">
+
+  <div class="cart-head">
+    <h2>Your Shopping Cart</h2>
+    <button class="close-cart" onclick="toggleCart()">×</button>
+  </div>
+
+  <div id="cart-items">
+    Your cart is empty.
+  </div>
+
+  <div class="cart-total">
+    Total: PKR <span id="cart-total">0</span>
+  </div>
+
+  <button class="gold-btn" onclick="checkout()">
+    CHECKOUT
+  </button>
+
+</div>
+
+<!-- FOOTER -->
+
+<footer>
+  <h2>ROLEX LUXURY</h2>
+  <p>Timeless Style. Elegant Design.</p>
+  <p>Home | Collection | About | Contact</p>
+  <p>© 2026 Rolex Luxury. Independent demo website.</p>
+  <p>Not affiliated with Rolex SA.</p>
+</footer>
+
+<script>
+
+// SHOPPING CART
+
+let cart = [];
+
+function addCart(name, price) {
+  let item = cart.find(p => p.name === name);
+
+  if(item) {
+    item.quantity++;
+  } else {
+    cart.push({name, price, quantity: 1});
+  }
+
+  updateCart();
+  alert(name + " added to cart!");
+}
+
+function updateCart() {
+  let totalItems = cart.reduce(
+    (sum, item) => sum + item.quantity, 0
+  );
+
+  document.getElementById("cart-count").innerText = totalItems;
+
+  let total = 0;
+
+  let html = cart.map((item, index) => {
+    total += item.price * item.quantity;
+
+    return `
+      <div class="cart-item">
+        <div>
+          <strong>${item.name}</strong><br>
+          PKR ${item.price.toLocaleString()}<br>
+          Quantity: ${item.quantity}
+        </div>
+        <div>
+          <button onclick="changeQuantity(${index},1)">+</button>
+          <button onclick="changeQuantity(${index},-1)">-</button>
+          <button onclick="removeItem(${index})">Remove</button>
+        </div>
+      </div>
+    `;
+  }).join("");
+
+  document.getElementById("cart-items").innerHTML =
+    html || "Your cart is empty.";
+
+  document.getElementById("cart-total").innerText =
+    total.toLocaleString();
+}
+
+function changeQuantity(index, amount) {
+  cart[index].quantity += amount;
+
+  if(cart[index].quantity <= 0) {
+    cart.splice(index, 1);
+  }
+
+  updateCart();
+}
+
+function removeItem(index) {
+  cart.splice(index, 1);
+  updateCart();
+}
+
+function toggleCart() {
+  document.getElementById("cart-panel")
+    .classList.toggle("open");
+}
+
+function checkout() {
+  if(cart.length === 0) {
+    alert("Your cart is empty!");
+    return;
+  }
+
+  alert("This is a demo checkout. Connect a payment or order service to accept real orders.");
+}
+
+// PRODUCT FILTER
+
+function filterProducts(category, button) {
+  document.querySelectorAll(".filter-btn").forEach(btn => {
+    btn.classList.remove("active");
+  });
+
+  button.classList.add("active");
+
+  document.querySelectorAll(".product").forEach(product => {
+    let categories = product.dataset.category.split(" ");
+
+    product.style.display =
+      category === "all" || categories.includes(category)
+        ? "block" : "none";
+  });
+}
+
+// NEWSLETTER
+
+function subscribe(event) {
+  event.preventDefault();
+  alert("Thank you for subscribing!");
+  event.target.reset();
+}
+
+// CONTACT FORM
+
+function contactMessage(event) {
+  event.preventDefault();
+  alert("Thank you! Your demo message has been submitted.");
+  event.target.reset();
+}
+
+</script>
+
+</body>
+</html>
